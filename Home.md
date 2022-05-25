@@ -1,6 +1,10 @@
 # Welcome to the utilities-api wiki!
 
 
+## Pages
+- [Webhooks](https://github.com/oracle-hackers/utilities-api/wiki/Webhooks)
+- [Errors](https://github.com/oracle-hackers/utilities-api/wiki/Error-messages-and-codes)
+
 ## Python examples
 
 ### Basic ping 
