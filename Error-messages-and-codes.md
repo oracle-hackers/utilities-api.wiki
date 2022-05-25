@@ -1,8 +1,5 @@
 # Below is a list of error messages and codes you may run across while using the utilities API.
 
-
-***
-
 ## Errors
 | Code| Details                                                               |
 | ----|:---------------------------------------------------------------------:|
