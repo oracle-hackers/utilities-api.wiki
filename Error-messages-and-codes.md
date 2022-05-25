@@ -4,14 +4,16 @@
 ***
 
 ## Errors
-| Code| Message                      |  Details                                                               |
-| ----|:----------------------------:| ----------------------------------------------------------------------:|
-| 200 | response                     |  Successful request                                                    |
-| 404 | are you blind? read the docs |  That endpoint doesn't exist or you've misspelt it                     | 
-| 405 | you suck kys                 |  That endpoint only accepts a type of request (`POST`, `GET`, `DELETE`, etc) |
-| 401 | dead token momento?          |  The account token you passed was invalid/dead                         |
-| 403 | locked token momento?        |  The account token you passed was locked (phone &or email)             |
-| 403 | ratelimited [...]            |  Either discord is ratelimiting one of our proxies or you have hit your ratelimit for our API |
-| 500 | error                        |  An error occurred on our servers, - nothing to do with you - and has been raised to staff |
+| Code| Details                                                               |
+| ----|:---------------------------------------------------------------------:|
+| 200 | Successful request (with response)                                    |
+| 204 | Successful request (no response)                                      |
+| 400 | Improperly formatted request/ un-interpretable by API                 | 
+| 404 | That endpoint doesn't exist or you've misspelt it                     | 
+| 405 | That endpoint only accepts a type of request (`POST`, `GET`, etc)     |
+| 401 | Unauthorised: dead token/webhook url                                  |
+| 403 | Forbidden: valid auth, lacking permission (eg phone locked token)     |
+| 429 | Either discord is ratelimiting one of our proxies or you have hit your ratelimit for our API |
+| 500 | An error occurred on our servers, - nothing to do with you - and has been raised to staff |
 
 adding more as needed
