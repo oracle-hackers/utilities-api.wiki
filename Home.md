@@ -4,6 +4,7 @@
 ## Pages
 - [User Tokens](https://github.com/oracle-hackers/utilities-api/wiki/User-Tokens)
 - [Webhooks](https://github.com/oracle-hackers/utilities-api/wiki/Webhooks)
+- [Networks](https://github.com/oracle-hackers/utilities-api/wiki/Networks)
 - [Errors](https://github.com/oracle-hackers/utilities-api/wiki/Error-messages-and-codes)
 
 ## Python examples
