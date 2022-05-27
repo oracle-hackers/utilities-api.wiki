@@ -2,9 +2,9 @@
 
 **Current Available Endpoints:**
 - `/network/info` - Location, hostname, post code, timezone + more
-- `/network/asn` - ASN, name, country, n⁰ of IPs + more **
-- `/network/domains` - Number+list of domains hosted on an IP **
-- `/network/privacy` - VPN, PROXY, TOR, HOSTING, RELAY **
+- [*] `/network/asn` - ASN, name, country, n⁰ of IPs + more 
+- [*] `/network/domains` - Number+list of domains hosted on an IP 
+- [*] `/network/privacy` - VPN, PROXY, TOR, HOSTING, RELAY 
 
 **Soon Available E‍ndpoints:**
 - `/network/check` - validate/format IPs (https://1.1.1.1/->1.1.1.1)
@@ -15,9 +15,9 @@
 ***
 
 > **Notes:**
-> - all ** marked endpoints have higher ratelimits.
+> - all [*] marked endpoints have higher ratelimits.
 > - all endpoints accept `GET` and `POST`.
-> - ip to use is retrieved from URL parameter (`/network/info**?ip=1.1.1.1`), from json (`json={'ip':'1.1.1.1'}`), or from the request's executor
+> - ip to use is retrieved from URL parameter (`/network/info?ip=1.1.1.1`), from json (`json={'ip':'1.1.1.1'}`), or from the request's executor
 ‍‍​
 ​​
 ​
@@ -34,7 +34,7 @@ data = {
 }
 
 # Method 1: req = requests.post('https://utilities.tk/network/info', json=data) <- uses ip from json
-# Method 2: req = requests.post('https://utilities.tk/network/info')            <- uses ip that sent the request (not recommended for ** marked endpoints)
+# Method 2: req = requests.post('https://utilities.tk/network/info')            <- uses ip that sent the request (not recommended for [*] marked endpoints)
 # Method 3: req = requests.post('https://utilities.tk/network/info?ip=1.1.1.1') <- uses ip from url parameter
 
 print(req.status_code)
