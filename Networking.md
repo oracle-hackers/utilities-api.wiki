@@ -41,7 +41,7 @@ print(req.status_code)
 print(req.text)
 ```
 #### Output:
-```
+```json
 200
 
 {"anycast":true,"city":"Los Angeles","country":"US","hostname":"one.one.one.one","ip":"1.1.1.1","loc":"34.0522,-118.2437","org":"AS13335 Cloudflare, Inc.","postal":"90076","region":"California","timezone":"America/Los_Angeles"}
@@ -66,7 +66,7 @@ print(req.status_code)
 print(req.text)
 ```
 #### Output:
-```
+```json
 200
 
 {"data":{"hosting":true,"proxy":false,"relay":false,"service":"","tor":false,"vpn":false},"input":"1.1.1.1"}
