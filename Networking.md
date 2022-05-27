@@ -46,4 +46,31 @@ print(req.text)
 
 {"anycast":true,"city":"Los Angeles","country":"US","hostname":"one.one.one.one","ip":"1.1.1.1","loc":"34.0522,-118.2437","org":"AS13335 Cloudflare, Inc.","postal":"90076","region":"California","timezone":"America/Los_Angeles"}
 ``` 
+
+​​
+​​
+​​
+### Get privacy info about an IP address
+```py
+import requests
+
+data = {
+    'ip':'1.1.1.1'
+}
+
+# Method 1: req = requests.post('https://utilities.tk/network/privacy', json=data) <- uses ip from json
+# Method 2: req = requests.post('https://utilities.tk/network/privacy')            <- uses ip that sent the request (not recommended for [*] marked endpoints)
+# Method 3: req = requests.post('https://utilities.tk/network/privacy?ip=1.1.1.1') <- uses ip from url parameter
+
+print(req.status_code)
+print(req.text)
+```
+#### Output:
+```
+200
+
+{"data":{"hosting":true,"proxy":false,"relay":false,"service":"","tor":false,"vpn":false},"input":"1.1.1.1"}
+``` 
+
+
 _output may vary depending on IP._
