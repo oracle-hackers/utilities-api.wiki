@@ -1,5 +1,12 @@
 # Endpoints for manipulating discord webhooks
 
+Current Available Endpoints:
+- `/webhooks/check`
+- `/webhooks/send`
+- `/webhooks/delete`
+- `/webhooks/spam`
+
+
 ## Python examples
 
 ### Check if a webhook url is valid
