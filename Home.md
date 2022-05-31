@@ -2,7 +2,7 @@
 
 
 ***
-**# ALL ENDPOINTS ARE NOW FULL ASYNCRONUS, and most now take data form json or by url parameter**
+# **ALL ENDPOINTS ARE NOW FULL ASYNCRONUS, and most now take data form json or by url parameter**
 ### url parameter examples: 
 - single parameter: `https://utilities.tk/network/info?ip=1.1.1.1` 
 
