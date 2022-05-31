@@ -7,7 +7,7 @@
 - [*] `/network/privacy` - VPN, PROXY, TOR, HOSTING, RELAY 
 
 **Soon Available E‍ndpoints:**
-- `/network/check` - validate/format IPs (https://1.1.1.1/->1.1.1.1)
+- `/network/check` - validate/format IPs (https://1.1.1.1/ -> 1.1.1.1)
 
 ​​
 ​​
