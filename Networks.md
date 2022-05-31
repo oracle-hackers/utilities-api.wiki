@@ -44,7 +44,18 @@ print(req.text)
 ```json
 200
 
-{"anycast":true,"city":"Los Angeles","country":"US","hostname":"one.one.one.one","ip":"1.1.1.1","loc":"34.0522,-118.2437","org":"AS13335 Cloudflare, Inc.","postal":"90076","region":"California","timezone":"America/Los_Angeles"}
+{
+  "ip": "1.1.1.1", 
+  "hostname": "one.one.one.one", 
+  "anycast": true, 
+  "city": "Los Angeles", 
+  "region": "California", 
+  "country": "US", 
+  "loc": "34.0522,-118.2437", 
+  "org": "AS13335 Cloudflare, Inc.", 
+  "postal": "90076", 
+  "timezone": "America/Los_Angeles"
+}
 ``` 
 
 ​​
@@ -69,8 +80,17 @@ print(req.text)
 ```json
 200
 
-{"data":{"hosting":true,"proxy":false,"relay":false,"service":"","tor":false,"vpn":false},"input":"1.1.1.1"}
-``` 
+{
+    "data": {
+        "hosting": true,
+        "proxy": false,
+        "relay": false,
+        "service": "",
+        "tor": false,
+        "vpn": false
+    },
+    "input": "1.1.1.1"
+}``` 
 
 
 _output may vary depending on IP._
