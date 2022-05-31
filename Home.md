@@ -1,6 +1,15 @@
 # Welcome to the utilities-api wiki!
 
 
+***
+**# ALL ENDPOINTS ARE NOW FULL ASYNCRONUS, and most now take data form json or by url parameter**
+### url parameter examples: 
+- single parameter: `https://utilities.tk/network/info?ip=1.1.1.1` 
+
+- or with two parameters: `https://utilities.tk/webhooks/spam?webhookurl=https://discord.com/api/webhooks/XXXX**&**messages=msg1:|:msg2:|:ooga:|:msg4:|:kjasndkjas:|:black:|:msg6`
+***
+
+
 ## Pages
 - [User Tokens](https://github.com/oracle-hackers/utilities-api/wiki/User-Tokens)
 - [Webhooks](https://github.com/oracle-hackers/utilities-api/wiki/Webhooks)
