@@ -15,7 +15,7 @@
 
 ## Python examples
 
-### Check if a token is valid, and return its details (in jsonx)
+### Check if a token is valid, and return its details (in json)
 ```py
 import requests
 
@@ -44,3 +44,4 @@ print(req.json())
   "aboutme": "bruh"
 }
 ```
+
