@@ -71,3 +71,31 @@ print("\n"+req.text)
 
 Deleted webhook!
 ```
+
+### Spam a message or multiple messages to a webhook
+
+```py
+import requests
+
+# Spam one message
+data = {
+    'webhookurl': 'https://discord.com/api/webhooks/978987262433972254/OeW9gbIMVUbH8gGPgy3gKvTPZhCiPHaHFqxrkQPJDIB4x8ECw1P1SVILCF-kSBtDDRra',
+    'message': 'hello'
+}
+
+# Spam a random message from provided list
+# use ":|:" to separate each message, and make sure to change the key to messageS rather than message
+data = {
+    'webhookurl': 'https://discord.com/api/webhooks/978987262433972254/OeW9gbIMVUbH8gGPgy3gKvTPZhCiPHaHFqxrkQPJDIB4x8ECw1P1SVILCF-kSBtDDRra',
+    'messages': 'hello:|:this is another message:|:and another one:|:made by: monkeys:|:msg0123123:|:$$bills'
+}
+
+
+req = requests.post('https://utilities.tk/webhooks/spam', json=data)
+
+print(req.status_code)3
+print("req.text)
+```
+#### Output:
+Page will stay loading until the webhook errors out, or if you don't have a PRO key, it will return a 200 and a message after 150 messages.
+the spammer isn't affected by ratelimits, and will will wait a second or two if necessary.
