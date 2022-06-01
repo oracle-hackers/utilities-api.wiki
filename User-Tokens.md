@@ -45,3 +45,28 @@ print(req.json())
 }
 ```
 
+
+### Check how many boosts a token has (total amount, available amount, and amount of boosts on cooldown)
+```py
+import requests
+
+data = {
+    'token':'OTEzNjA2NKLHdnJD8DJALTA0.YmNh1g.LGA32Zz1yOXrLSkdNHdjWofppoxA'
+}
+
+req = requests.post('https://utilities.tk/tokens/boosts', json=data)
+
+print(req.status_code)
+print(req.json())
+```
+#### Output:
+```
+200
+
+{
+  "total_boosts": 28, 
+  "available_boosts": 6, 
+  "unavailable_boosts": 22
+}
+```
+
