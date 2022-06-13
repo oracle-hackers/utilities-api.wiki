@@ -6,6 +6,7 @@ Current Available Endpoints:
 - `/webhooks/delete`
 - `/webhooks/spam`
 
+Note that all endpoints start by checking the provided webhook, and will return relating status codes/text
 
 ## Python examples
 
