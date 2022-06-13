@@ -99,5 +99,5 @@ print("req.text)
 #### Output:
 You might see a cloudflare error page for a `524` error code, this is just because of the security time out we have setup, the task will still complete itself.
 
-Page will stay loading until the webhook errors out, or if you don't have a PRO key, it will return a 200 and a message after 150 messages.
+Page will stay loading until the webhook errors out, or if you don't have a PRO key, it will return a 200 status code and some text after sending 100 messages to the specified webhook.
 the spammer isn't affected by ratelimits, and will will wait a second or two if necessary.
