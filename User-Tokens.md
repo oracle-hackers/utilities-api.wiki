@@ -12,6 +12,12 @@
 - `/tokens/massdm`
 - `/tokens/pfp`
 
+## Notes
+- all endpoints start by checking the provided token, and will return relating status codes/text
+- when using `GET` requests, you don't need quotation marks etc in parameters, this applies to all endpoints
+     bad request: `https://utilities.tk/tokens/check?token="OMGMYTOKEN"`
+     good request: `https://utilities.tk/tokens/check?token=OMGMYTOKEN`
+
 
 ## Python examples
 
